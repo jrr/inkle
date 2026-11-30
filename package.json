@@ -43,7 +43,7 @@
     "ink-testing-library": "^4.0.0",
     "prettier": "^3.10.1",
     "prettier-plugin-organize-imports": "^4.3.0",
-    "typescript": "6.0.3",
+    "typescript": "7.0.2",
     "vitest": "^4.1.11"
   },
   "packageManager": "yarn@4.19.0"
